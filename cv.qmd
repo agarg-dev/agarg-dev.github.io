@@ -4,49 +4,60 @@ title: "Curriculum Vitae"
 
 <div style="text-align: right">
   <a href="files/cv.pdf" class="btn btn-primary" target="_blank" role="button">
-    <i class="bi bi-file-earmark-pdf"></i> Download Full CV
+    <i class="bi bi-file-earmark-pdf"></i> Download Résumé
   </a>
 </div>
 
 ## Education
 
 **University of Calgary** | Calgary, Canada
-<br> *PhD in Electrical and Software Engineering* | *Current*
+<br> *PhD in Electrical and Software Engineering* | *Jan 2025 – Present*
 <br> **Advisor:** Prof. Samira Ebrahimi Kahou
 <br> **GPA:** 4.0/4.0
+<br> **Research focus:** Interpretability in deep learning
 
 **University of Southern California** | Los Angeles, USA
-<br> *M.S. in Computer Science* | *2021*
+<br> *M.S. in Computer Science* | *Jan 2020 – Dec 2021*
 <br> **GPA:** 4.0/4.0
-<br> **Coursework:** Machine Learning, Deep Learning, NLP, Information Retrieval, Algorithms
+<br> **Coursework:** Machine Learning, Deep Learning, Natural Language Processing, Information Retrieval, Database Systems, Algorithms, Web Technologies
 
 **SRM Institute of Science and Technology** | Chennai, India
-<br> *B.Tech. in Computer Science and Engineering* | *2019*
+<br> *B.Tech. in Computer Science and Engineering* | *May 2015 – Jun 2019*
 <br> **Grade:** 90.97/100
+
+---
+
+## Research & Publications
+
+See the [Research page](research.qmd) for publications, preprints, and projects.
 
 ---
 
 ## Professional Experience
 
 **Salesforce** | Software Engineer | *San Francisco, CA*
-*Jan 2022 – March 2023*
+<br> *Jan 2022 – Mar 2023*
 
-* **Hyperforce Security:** Engineered features to control certificate renewal and supported the transition to Hyperforce, allowing security-sensitive customers to remain on 1st-party data centers.
-* **Infrastructure Security:** Integrated Cloudflare APIs (Web Application Firewall) into the workflow to enhance security against malicious incoming traffic.
-* **Testing & Quality:** Took initiative to write unit and integration tests using Spring, increasing code coverage by **60-75%** for critical classes.
+* Developed and maintained domain and certificate lifecycle features, including controls for renewing certificates in specific data centers.
+* Supported the Hyperforce transition by enabling security-sensitive customers to remain on first-party data centers.
+* Integrated Cloudflare Web Application Firewall APIs and wrote Spring unit and integration tests that increased test coverage by **60–75%** for multiple classes.
 
-**Harvard University** | Computer Scientist Trainee
-*Sept 2021 – Dec 2021*
+**Harvard University** | Computer Scientist Trainee | *Boston, MA*
+<br> *Sep 2021 – Dec 2021*
 
-* **Optimization:** Implemented scripts for streamlined access to Docker THOMAS containers using Boutiques.
-* **Impact:** Resulted in a **200% reduction** in workload overhead for researchers accessing containerized tools.
+* Implemented Boutiques-based scripts to simplify access to commands in the THOMAS Docker research container.
 
 **Apple** | Machine Learning Intern | *Cupertino, CA*
-*May 2021 – Aug 2021*
+<br> *May 2021 – Aug 2021*
 
-* **Issue Routing:** Developed a multi-class classification system to automatically route user-reported issues to the appropriate engineering teams.
-* **NLP Pipeline:** Performed data analysis on class skewness and utilized Sentence Embeddings and TF-IDF to extract semantic features from issue logs.
-* **Results:** Achieved an **88% F1 Score** on team routing and **95% accuracy** on crash/non-crash detection using Random Forest models.
+* Developed a multiclass classifier to route user-reported issues to engineering teams. Used sentence embeddings and TF-IDF for issue text and embedding similarity to identify relevant log details.
+* Trained random forest models that achieved **88% F1** on in-team versus out-of-team routing, **95% F1** on crash detection, and **88% F1** across five out-of-team categories.
+
+**Carma Cam** | Computer Vision Intern | *Los Angeles, CA*
+<br> *May 2020 – Aug 2020*
+
+* Improved YOLO stop-sign detection accuracy from **25% to 90%** by reducing false positives across lighting conditions using HSV color space and image preprocessing.
+* Preprocessed vehicle imagery and fine-tuned a YOLO model for truck recognition.
 
 ---
 

@@ -18,7 +18,7 @@
     "href": "posts/clvqvae/index.html",
     "title": "CLVQ-VAE: Discovering Discrete Concepts Across Transformer Layers",
     "section": "",
-    "text": "This post accompanies our paper Cross-Layer Discrete Concept Discovery for Interpreting Language Models (with Xuemin Yu, Hassan Sajjad, and Samira Ebrahimi Kahou). 📄 Paper · 💻 Code"
+    "text": "This post accompanies our paper Cross-Layer Discrete Concept Discovery for Interpreting Language Models, published in Transactions on Machine Learning Research in September 2026 (with Xuemin Yu, Hassan Sajjad, and Samira Ebrahimi Kahou). 📄 Paper · arXiv · 💻 Code"
   },
   {
     "objectID": "posts/clvqvae/index.html#why-is-it-so-hard-to-look-inside-a-transformer",
@@ -81,35 +81,35 @@
     "href": "posts/clvqvae/index.html#citation",
     "title": "CLVQ-VAE: Discovering Discrete Concepts Across Transformer Layers",
     "section": "Citation",
-    "text": "Citation\n@article{garg2026clvqvae,\n  title   = {Cross-Layer Discrete Concept Discovery for Interpreting Language Models},\n  author  = {Garg, Ankur and Yu, Xuemin and Sajjad, Hassan and Ebrahimi Kahou, Samira},\n  journal = {arXiv preprint arXiv:2506.20040},\n  year    = {2026}\n}"
+    "text": "Citation\n@article{garg2026crosslayer,\n  title   = {Cross-Layer Discrete Concept Discovery for Interpreting Language Models},\n  author  = {Ankur Garg and Xuemin Yu and Hassan Sajjad and Samira Ebrahimi Kahou},\n  journal = {Transactions on Machine Learning Research},\n  issn    = {2835-8856},\n  year    = {2026},\n  url     = {https://openreview.net/forum?id=XbBvGKSoEG},\n  note    = {}\n}"
   },
   {
     "objectID": "research.html",
     "href": "research.html",
     "title": "Research",
     "section": "",
-    "text": "Under Review [PDF, Code, Blog post]\n\n\n\n\n\n\nWe introduce NCT (Neural Classification Trees), a framework for robustness to spurious correlations that encodes subgroup structure directly in a tree-shaped architecture. By routing each sample to an easy or hard branch based on prediction correctness and reusing those routes as pseudo-labels, NCT isolates minority subgroups without any group supervision. Across five benchmarks it matches state-of-the-art worst-group accuracy while being the only method whose inference-time architecture exposes the discovered partition, with hard branches consistently capturing minority subgroups (e.g. 82% of minority landbirds-on-water on Waterbirds).\n\n\n\n\n\n\n\nUnder Review [PDF, Code, Blog post]\n\n\n\n\n\n\nWe introduce CLVQ-VAE, a framework that interprets Large Language Models by collapsing redundant residual-stream features into a discrete codebook of concept vectors learned across a pair of layers. Unlike sparse autoencoders, each input maps to a single discrete concept rather than a linear combination of neurons. Across four models and twelve model-dataset settings, the discovered concepts are both faithful (a 93.2% accuracy drop when the salient concept is ablated on RoBERTa/ERASER-Movie) and interpretable, reaching 78.2% model alignment with human annotators and ranking first under an ensemble of LLM judges."
+    "text": "Transactions on Machine Learning Research, 2026 [Paper, arXiv, Code, Blog post]\n\n\n\n\n\n\nCLVQ-VAE learns discrete concepts from transformer activations by reconstructing higher-layer representations through a codebook. On RoBERTa with ERASER-Movie, removing the most salient concept reduced downstream probe accuracy by 93.2%. Human annotators recovered the model’s predictions 78.2% of the time from the concept visualizations, compared with 54.1% using clustering. LLM judges ranked CLVQ-VAE first in 66.7% of comparisons.\n\n\n\n\n\n\n\nPreprint, 2026 [arXiv, Code, Blog post]\n\n\n\n\n\n\nNeural Classification Trees (NCT) discover latent subgroups by routing samples into easy or hard branches based on prediction correctness. The tree exposes those groups at inference time without using subgroup labels during training or validation. Across five benchmarks, NCT achieved competitive worst-group accuracy. Hard branches captured 82% of landbirds on water in Waterbirds and 73% of blond men in CelebA."
   },
   {
     "objectID": "research.html#selected-publications",
     "href": "research.html#selected-publications",
     "title": "Research",
     "section": "",
-    "text": "Under Review [PDF, Code, Blog post]\n\n\n\n\n\n\nWe introduce NCT (Neural Classification Trees), a framework for robustness to spurious correlations that encodes subgroup structure directly in a tree-shaped architecture. By routing each sample to an easy or hard branch based on prediction correctness and reusing those routes as pseudo-labels, NCT isolates minority subgroups without any group supervision. Across five benchmarks it matches state-of-the-art worst-group accuracy while being the only method whose inference-time architecture exposes the discovered partition, with hard branches consistently capturing minority subgroups (e.g. 82% of minority landbirds-on-water on Waterbirds).\n\n\n\n\n\n\n\nUnder Review [PDF, Code, Blog post]\n\n\n\n\n\n\nWe introduce CLVQ-VAE, a framework that interprets Large Language Models by collapsing redundant residual-stream features into a discrete codebook of concept vectors learned across a pair of layers. Unlike sparse autoencoders, each input maps to a single discrete concept rather than a linear combination of neurons. Across four models and twelve model-dataset settings, the discovered concepts are both faithful (a 93.2% accuracy drop when the salient concept is ablated on RoBERTa/ERASER-Movie) and interpretable, reaching 78.2% model alignment with human annotators and ranking first under an ensemble of LLM judges."
+    "text": "Transactions on Machine Learning Research, 2026 [Paper, arXiv, Code, Blog post]\n\n\n\n\n\n\nCLVQ-VAE learns discrete concepts from transformer activations by reconstructing higher-layer representations through a codebook. On RoBERTa with ERASER-Movie, removing the most salient concept reduced downstream probe accuracy by 93.2%. Human annotators recovered the model’s predictions 78.2% of the time from the concept visualizations, compared with 54.1% using clustering. LLM judges ranked CLVQ-VAE first in 66.7% of comparisons.\n\n\n\n\n\n\n\nPreprint, 2026 [arXiv, Code, Blog post]\n\n\n\n\n\n\nNeural Classification Trees (NCT) discover latent subgroups by routing samples into easy or hard branches based on prediction correctness. The tree exposes those groups at inference time without using subgroup labels during training or validation. Across five benchmarks, NCT achieved competitive worst-group accuracy. Hard branches captured 82% of landbirds on water in Waterbirds and 73% of blond men in CelebA."
   },
   {
     "objectID": "research.html#all-publications",
     "href": "research.html#all-publications",
     "title": "Research",
     "section": "All Publications",
-    "text": "All Publications\n\nDiscovering Latent Groups for Robust Classification  Ankur Garg, Ulrich Aïvodji, Samira Ebrahimi Kahou, Vincent Michalski. (Under Review). 2026. arXiv:2606.23609.  [PDF, Code, Blog post]\nCross-Layer Discrete Concept Discovery for Interpreting Language Models  Ankur Garg, Xuemin Yu, Hassan Sajjad, Samira Ebrahimi Kahou. (Under Review). 2025. arXiv:2506.20040.  [PDF, Code, Blog post]\nImproving Pathology Foundation Models for Brain Tissue using Parameter Efficient Fine-tuning  Abhishek Rajora, Ankur Garg, Eugene Vorontsov, Ana Nikolic, Samira Ebrahimi Kahou.  AI in Medicine Symposium: BEYOND THE ALGORITHM and Annual Alberta Biomedical Engineering Conference, 2025.  [Abstract (p. 145)]  Proposed a parameter-efficient adaptation (LoRA) of the Virchow2 foundation model to address domain shift in brain histopathology. Integrated the CHIEF pipeline to select diagnostically relevant tiles, improving accuracy on the TDBTA dataset to 87.07% (vs 83.21% baseline).\nHandwritten Text to Editable Text Document  Ankur Garg, Payal Deora, D. Malathi. ICECEIC 2019. ISBN 978-1-7281-0173-6.  Developed an image preprocessing pipeline using adaptive thresholding and skew correction. Implemented novel line and word segmentation techniques to achieve 84% accuracy on a 1,000-word test dataset."
+    "text": "All Publications\n\nConcept Trajectories for Auditing Undesirable Behavior in Long-Form Generation  Xuemin Yu, Ankur Garg, A.B. Siddique, Samira Ebrahimi Kahou, Hassan Sajjad. Accepted to Findings of EACL 2027.  [OpenReview]  Concept Trajectory Auditing tracks learned concepts across generated responses to identify sustained spans of undesirable behavior and show which concepts contributed most.\nCross-Layer Discrete Concept Discovery for Interpreting Language Models  Ankur Garg, Xuemin Yu, Hassan Sajjad, Samira Ebrahimi Kahou. Transactions on Machine Learning Research, 2026.  [Paper, arXiv, Code, Blog post]\nTRACE: Temporal Risk Assessment and Concept Editing for Safer Language Generation  Ankur Garg, Xuemin Yu, Hassan Sajjad, Samira Ebrahimi Kahou. SMASH 2026 (extended abstract).  [SMASH, arXiv]  TRACE tracks harmful-response risk during generation, selectively steers token activations, and records the concepts involved in detection and editing. It improved streaming F1 over Kelp in five of six comparisons.\nFrom Codebase to Culprit (C2C): Reducing the Search Space for Bugs with Semantic Retrieval and Hierarchical Reinforcement Learning  Ankur Garg, Corey Yang-Smith, Rishav Rishav, Ahmad Abdellatif, Samira Ebrahimi Kahou. Preprint, 2026.  [arXiv]  C2C retrieves candidate code from bug reports and stack traces, then searches files, functions, and lines using hierarchical reinforcement learning. On Elasticsearch it achieved 4.3× the line-level mean reciprocal rank of the evaluated flat approach.\nDiscovering Latent Groups for Robust Classification  Ankur Garg, Ulrich Aïvodji, Samira Ebrahimi Kahou, Vincent Michalski. Preprint, 2026.  [arXiv, Code, Blog post]\nVector Quantized Latent Concepts: A Scalable Alternative to Clustering-Based Concept Discovery  Xuemin Yu, Ankur Garg, Samira Ebrahimi Kahou, Hassan Sajjad. Preprint, 2026.  [arXiv]  VQLC learns a codebook of interpretable concepts from frozen language-model hidden states. At 500,000 tokens it used 2.54 GB of peak memory versus 17.52 GB for K-means.\nImproving Pathology Foundation Models for Brain Tissue using Parameter Efficient Fine-tuning  Abhishek Rajora, Ankur Garg, Eugene Vorontsov, Ana Nikolic, Samira Ebrahimi Kahou.  AI in Medicine Symposium: BEYOND THE ALGORITHM and Annual Alberta Biomedical Engineering Conference, 2025.  [Abstract (p. 145)]  Proposed a parameter-efficient adaptation (LoRA) of the Virchow2 foundation model to address domain shift in brain histopathology. Integrated the CHIEF pipeline to select diagnostically relevant tiles, improving accuracy on the TDBTA dataset to 87.07% (vs 83.21% baseline).\nHandwritten Text to Editable Text Document  Ankur Garg, Payal Deora, D. Malathi. ICECEIC 2019. ISBN 978-1-7281-0173-6.  Developed image preprocessing and segmentation methods for hand-captured text. A custom-trained PyTesseract model achieved 84% word-recognition accuracy on a 1,000-word test set."
   },
   {
     "objectID": "research.html#research-projects",
     "href": "research.html#research-projects",
     "title": "Research",
     "section": "Research Projects",
-    "text": "Research Projects\n\nAutoCorrect for MultiLingual Text (2021)  Advisor: Prof. Saty Raghavachary (USC)\n\nObjective: Address spelling variation challenges in Transliterated Hindi-English code-mixed text.\nMethod: Engineered a novel two-stage model using a Conditional Random Field (CRF) for language identification and a BILSTM-BERT model for context-aware auto-correction.\nResult: Created a custom 6,000-word dataset and achieved a 69.3% F1 score.\n\nMulti-Media Morse Code Recognition (2020)\n\nObjective: Enable patient-caregiver communication via Morse code recognition across diverse sound mediums (e.g., finger taps, claps).\nMethod: Trained a CRNN-CTC model on 60 hours of audio data, enhanced with Gaussian noise for robustness.\nResult: Achieved a 98.37% F1 score on untrained mediums, significantly surpassing single-medium baselines (2%)."
+    "text": "Research Projects\n\nKaggle Competitions (2024)\n\nRanked 5th of 2,201 in Steel Plate Defect Detection with a ROC-AUC of 0.899.\nAchieved 0.789 quadratic weighted kappa in Automated Essay Scoring using text features and boosted trees.\nBuilt an XGBoost classifier for credit-card fraud on 85,400 entries and achieved 86.33% F1 using undersampling and a weighted loss.\n\nCode-Mixed Hindi–English Autocorrect (2021)  Advisor: Prof. Saty Raghavachary (USC)\n\nBuilt a two-stage model using a conditional random field for language identification and BiLSTM–BERT for spelling correction.\nCreated a 6,000-word dataset, incorporated multilingual embeddings, and achieved 69.3% F1.\n\nMultimodal Morse Code Recognition (2020)\n\nDeveloped a recognizer for patient–caregiver communication using non-speech sounds such as taps and claps.\nTrained a CRNN–CTC model on 60 hours of audio across 13 sound sources and achieved 98.37% F1 on an unseen sound source, compared with 2% for a single-source baseline."
   },
   {
     "objectID": "posts/nct/index.html",
@@ -193,21 +193,21 @@
     "href": "index.html",
     "title": "Ankur Garg",
     "section": "",
-    "text": "I am a PhD student in the Department of Electrical and Software Engineering at the University of Calgary, advised by Prof. Samira Ebrahimi Kahou. I received my M.S. in Computer Science from the University of Southern California.\nMy research focuses on Machine Learning Interpretability and Large Language Models (LLMs). I am interested in deciphering the internal mechanisms of transformers to improve model transparency.\nPreviously, I was a Software Engineer at Salesforce and a Researcher at Harvard University."
+    "text": "I am a PhD student in the Department of Electrical and Software Engineering at the University of Calgary, advised by Prof. Samira Ebrahimi Kahou. I received my M.S. in Computer Science from the University of Southern California.\nMy research focuses on interpreting and auditing large language models. I study how concepts are represented across transformer layers and how those representations can help detect and steer undesirable behavior during generation. I also work on robustness to spurious correlations.\nPreviously, I was a Software Engineer at Salesforce, a Computer Scientist Trainee at Harvard University, and a Machine Learning Intern at Apple."
   },
   {
     "objectID": "index.html#bio",
     "href": "index.html#bio",
     "title": "Ankur Garg",
     "section": "",
-    "text": "I am a PhD student in the Department of Electrical and Software Engineering at the University of Calgary, advised by Prof. Samira Ebrahimi Kahou. I received my M.S. in Computer Science from the University of Southern California.\nMy research focuses on Machine Learning Interpretability and Large Language Models (LLMs). I am interested in deciphering the internal mechanisms of transformers to improve model transparency.\nPreviously, I was a Software Engineer at Salesforce and a Researcher at Harvard University."
+    "text": "I am a PhD student in the Department of Electrical and Software Engineering at the University of Calgary, advised by Prof. Samira Ebrahimi Kahou. I received my M.S. in Computer Science from the University of Southern California.\nMy research focuses on interpreting and auditing large language models. I study how concepts are represented across transformer layers and how those representations can help detect and steer undesirable behavior during generation. I also work on robustness to spurious correlations.\nPreviously, I was a Software Engineer at Salesforce, a Computer Scientist Trainee at Harvard University, and a Machine Learning Intern at Apple."
   },
   {
     "objectID": "index.html#news",
     "href": "index.html#news",
     "title": "Ankur Garg",
     "section": "News",
-    "text": "News\n\nJun 2026: Submitted “Discovering Latent Groups for Robust Classification” (NCT) and wrote an accompanying blog post.\nJun 2026: Wrote a blog post explaining our CLVQ-VAE interpretability framework.\nDec 2025: Submitted our paper “Cross-Layer Discrete Concept Discovery”.\nOct 2025: Presented our work “Improving Pathology Foundation Models for Brain Tissue” at the AI in Medicine Symposium and the Alberta BME Conference.\nJan 2025: Started my PhD at the University of Calgary.\nMar 2023: Completed my tenure as a Software Engineer at Salesforce."
+    "text": "News\n\nNov 2026: Mila featured our CLVQ-VAE work in its 2025–2026 Impact Report.\nNov 2026: Concept Trajectories for Auditing Undesirable Behavior in Long-Form Generation was accepted to Findings of EACL 2027.\nFall 2026: Our TRACE extended abstract got accepted at SMASH 2026. The full paper is available on arXiv.\nSep 2026: CLVQ-VAE was published in Transactions on Machine Learning Research.\nSep 2026: Released the C2C preprint on bug localization with semantic retrieval and hierarchical reinforcement learning.\nAug 2026: Co-authored Facilitating Audits of Language Models for Mila, explaining how CLVQ-VAE helps audit language models.\nJun 2026: Released the Discovering Latent Groups for Robust Classification preprint (NCT) and wrote an accompanying blog post.\nJun 2026: Wrote a blog post explaining our CLVQ-VAE interpretability framework.\nOct 2025: Presented our work “Improving Pathology Foundation Models for Brain Tissue” at the AI in Medicine Symposium and the Alberta BME Conference.\nJan 2025: Started my PhD at the University of Calgary.\nMar 2023: Completed my tenure as a Software Engineer at Salesforce."
   },
   {
     "objectID": "index.html#service-teaching-outreach",
@@ -221,28 +221,28 @@
     "href": "index.html#scholarships-awards",
     "title": "Ankur Garg",
     "section": "Scholarships & Awards",
-    "text": "Scholarships & Awards\n\nFaculty of Graduate Studies Doctoral Scholarship, $15,000, University of Calgary, 2026\nEyes High Doctoral Recruitment Scholarship, $26,000/year, University of Calgary, 2025-2029\nESE Graduate Research Award (2025-2026), $700, University of Calgary, 2025\nESE Graduate Research Award (2024-2025), $1,100, University of Calgary, 2025\nSRM Performance Scholarship, tuition rebate, SRM Institute, 2016-2017"
+    "text": "Scholarships & Awards\n\nFaculty of Graduate Studies Doctoral Scholarship, $15,000, University of Calgary, 2026\nEyes High Doctoral Recruitment Scholarship, $104,000 over four years, University of Calgary, 2025–2029\nESE Graduate Research Award (2025-2026), $700, University of Calgary, 2025\nESE Graduate Research Award (2024-2025), $1,100, University of Calgary, 2025\nSRM Performance Scholarship, tuition rebate, SRM Institute, 2016-2017"
   },
   {
     "objectID": "cv.html",
     "href": "cv.html",
     "title": "Curriculum Vitae",
     "section": "",
-    "text": "Download Full CV"
+    "text": "Download Résumé"
   },
   {
     "objectID": "cv.html#education",
     "href": "cv.html#education",
     "title": "Curriculum Vitae",
     "section": "Education",
-    "text": "Education\nUniversity of Calgary | Calgary, Canada  PhD in Electrical and Software Engineering | Current  Advisor: Prof. Samira Ebrahimi Kahou  GPA: 4.0/4.0\nUniversity of Southern California | Los Angeles, USA  M.S. in Computer Science | 2021  GPA: 4.0/4.0  Coursework: Machine Learning, Deep Learning, NLP, Information Retrieval, Algorithms\nSRM Institute of Science and Technology | Chennai, India  B.Tech. in Computer Science and Engineering | 2019  Grade: 90.97/100"
+    "text": "Education\nUniversity of Calgary | Calgary, Canada  PhD in Electrical and Software Engineering | Jan 2025 – Present  Advisor: Prof. Samira Ebrahimi Kahou  GPA: 4.0/4.0  Research focus: Interpretability in deep learning\nUniversity of Southern California | Los Angeles, USA  M.S. in Computer Science | Jan 2020 – Dec 2021  GPA: 4.0/4.0  Coursework: Machine Learning, Deep Learning, Natural Language Processing, Information Retrieval, Database Systems, Algorithms, Web Technologies\nSRM Institute of Science and Technology | Chennai, India  B.Tech. in Computer Science and Engineering | May 2015 – Jun 2019  Grade: 90.97/100"
   },
   {
     "objectID": "cv.html#professional-experience",
     "href": "cv.html#professional-experience",
     "title": "Curriculum Vitae",
     "section": "Professional Experience",
-    "text": "Professional Experience\nSalesforce | Software Engineer | San Francisco, CA Jan 2022 – March 2023\n\nHyperforce Security: Engineered features to control certificate renewal and supported the transition to Hyperforce, allowing security-sensitive customers to remain on 1st-party data centers.\nInfrastructure Security: Integrated Cloudflare APIs (Web Application Firewall) into the workflow to enhance security against malicious incoming traffic.\nTesting & Quality: Took initiative to write unit and integration tests using Spring, increasing code coverage by 60-75% for critical classes.\n\nHarvard University | Computer Scientist Trainee Sept 2021 – Dec 2021\n\nOptimization: Implemented scripts for streamlined access to Docker THOMAS containers using Boutiques.\nImpact: Resulted in a 200% reduction in workload overhead for researchers accessing containerized tools.\n\nApple | Machine Learning Intern | Cupertino, CA May 2021 – Aug 2021\n\nIssue Routing: Developed a multi-class classification system to automatically route user-reported issues to the appropriate engineering teams.\nNLP Pipeline: Performed data analysis on class skewness and utilized Sentence Embeddings and TF-IDF to extract semantic features from issue logs.\nResults: Achieved an 88% F1 Score on team routing and 95% accuracy on crash/non-crash detection using Random Forest models."
+    "text": "Professional Experience\nSalesforce | Software Engineer | San Francisco, CA  Jan 2022 – Mar 2023\n\nDeveloped and maintained domain and certificate lifecycle features, including controls for renewing certificates in specific data centers.\nSupported the Hyperforce transition by enabling security-sensitive customers to remain on first-party data centers.\nIntegrated Cloudflare Web Application Firewall APIs and wrote Spring unit and integration tests that increased test coverage by 60–75% for multiple classes.\n\nHarvard University | Computer Scientist Trainee | Boston, MA  Sep 2021 – Dec 2021\n\nImplemented Boutiques-based scripts to simplify access to commands in the THOMAS Docker research container.\n\nApple | Machine Learning Intern | Cupertino, CA  May 2021 – Aug 2021\n\nDeveloped a multiclass classifier to route user-reported issues to engineering teams. Used sentence embeddings and TF-IDF for issue text and embedding similarity to identify relevant log details.\nTrained random forest models that achieved 88% F1 on in-team versus out-of-team routing, 95% F1 on crash detection, and 88% F1 across five out-of-team categories.\n\nCarma Cam | Computer Vision Intern | Los Angeles, CA  May 2020 – Aug 2020\n\nImproved YOLO stop-sign detection accuracy from 25% to 90% by reducing false positives across lighting conditions using HSV color space and image preprocessing.\nPreprocessed vehicle imagery and fine-tuned a YOLO model for truck recognition."
   },
   {
     "objectID": "cv.html#technical-skills",
@@ -250,5 +250,12 @@
     "title": "Curriculum Vitae",
     "section": "Technical Skills",
     "text": "Technical Skills\n\nLanguages: Python, Java, C/C++, SQL, TypeScript\nMachine Learning: PyTorch, TensorFlow, Scikit-learn, HuggingFace Transformers, Pandas, NumPy\nWeb & Tools: Docker, Git, Angular, Node.js, Spring Boot, AWS, Jenkins"
+  },
+  {
+    "objectID": "cv.html#research-publications",
+    "href": "cv.html#research-publications",
+    "title": "Curriculum Vitae",
+    "section": "Research & Publications",
+    "text": "Research & Publications\nSee the Research page for publications, preprints, and projects."
   }
 ]

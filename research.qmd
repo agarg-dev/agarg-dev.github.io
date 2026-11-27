@@ -5,27 +5,8 @@ title: "Research"
 ## Selected Publications
 
 ::: {.selected-pub}
-### **Discovering Latent Groups for Robust Classification (NCT)**
-*Under Review* [[PDF](https://arxiv.org/abs/2606.23609), [Code](https://github.com/agarg-dev/Neural-Classification-Trees), [Blog post](posts/nct/index.html)]
-
-:::: {layout="[45, 55]"}
-
-::: {#first-column}
-![](posts/nct/images/nct_architecture.png)
-:::
-
-::: {#second-column}
-We introduce **NCT (Neural Classification Trees)**, a framework for robustness to spurious correlations that encodes subgroup structure directly in a tree-shaped architecture. By routing each sample to an *easy* or *hard* branch based on prediction correctness and reusing those routes as pseudo-labels, NCT isolates minority subgroups without any group supervision. Across five benchmarks it matches state-of-the-art worst-group accuracy while being the only method whose inference-time architecture exposes the discovered partition, with hard branches consistently capturing minority subgroups (e.g. **82%** of minority landbirds-on-water on Waterbirds).
-:::
-
-::::
-:::
-
----
-
-::: {.selected-pub}
 ### **Cross-Layer Discrete Concept Discovery (CLVQ-VAE)**
-*Under Review* [[PDF](https://arxiv.org/abs/2506.20040), [Code](https://github.com/agarg-dev/CLVQVAE), [Blog post](blog.html)]
+*Transactions on Machine Learning Research, 2026* [[Paper](https://openreview.net/forum?id=XbBvGKSoEG), [arXiv](https://arxiv.org/abs/2506.20040), [Code](https://github.com/agarg-dev/CLVQVAE), [Blog post](posts/clvqvae/index.qmd)]
 
 :::: {layout="[45, 55]"}
 
@@ -34,7 +15,26 @@ We introduce **NCT (Neural Classification Trees)**, a framework for robustness t
 :::
 
 ::: {#second-column}
-We introduce **CLVQ-VAE**, a framework that interprets Large Language Models by collapsing redundant residual-stream features into a discrete codebook of concept vectors learned across a pair of layers. Unlike sparse autoencoders, each input maps to a *single* discrete concept rather than a linear combination of neurons. Across four models and twelve model-dataset settings, the discovered concepts are both faithful (a **93.2% accuracy drop** when the salient concept is ablated on RoBERTa/ERASER-Movie) and interpretable, reaching **78.2% model alignment** with human annotators and ranking first under an ensemble of LLM judges.
+**CLVQ-VAE** learns discrete concepts from transformer activations by reconstructing higher-layer representations through a codebook. On RoBERTa with ERASER-Movie, removing the most salient concept reduced downstream probe accuracy by **93.2%**. Human annotators recovered the model’s predictions **78.2%** of the time from the concept visualizations, compared with **54.1%** using clustering. LLM judges ranked CLVQ-VAE first in **66.7%** of comparisons.
+:::
+
+::::
+:::
+
+---
+
+::: {.selected-pub}
+### **Discovering Latent Groups for Robust Classification (NCT)**
+*Preprint, 2026* [[arXiv](https://arxiv.org/abs/2606.23609), [Code](https://github.com/agarg-dev/Neural-Classification-Trees), [Blog post](posts/nct/index.qmd)]
+
+:::: {layout="[45, 55]"}
+
+::: {#first-column}
+![](posts/nct/images/nct_architecture.png)
+:::
+
+::: {#second-column}
+**Neural Classification Trees (NCT)** discover latent subgroups by routing samples into easy or hard branches based on prediction correctness. The tree exposes those groups at inference time without using subgroup labels during training or validation. Across five benchmarks, NCT achieved competitive worst-group accuracy. Hard branches captured **82%** of landbirds on water in Waterbirds and **73%** of blond men in CelebA.
 :::
 
 ::::
@@ -44,13 +44,33 @@ We introduce **CLVQ-VAE**, a framework that interprets Large Language Models by 
 
 ## All Publications
 
-* **Discovering Latent Groups for Robust Classification**
-  <br> **Ankur Garg**, Ulrich Aïvodji, Samira Ebrahimi Kahou, Vincent Michalski. *(Under Review)*. 2026. arXiv:2606.23609.
-  <br> [[PDF](https://arxiv.org/abs/2606.23609), [Code](https://github.com/agarg-dev/Neural-Classification-Trees), [Blog post](posts/nct/index.html)]
+* **Concept Trajectories for Auditing Undesirable Behavior in Long-Form Generation**
+  <br> Xuemin Yu, **Ankur Garg**, A.B. Siddique, Samira Ebrahimi Kahou, Hassan Sajjad. *Accepted to Findings of EACL 2027*.
+  <br> [[OpenReview](https://openreview.net/forum?id=JiwqYqh52g)]
+  <br> Concept Trajectory Auditing tracks learned concepts across generated responses to identify sustained spans of undesirable behavior and show which concepts contributed most.
 
 * **Cross-Layer Discrete Concept Discovery for Interpreting Language Models**
-  <br> **Ankur Garg**, Xuemin Yu, Hassan Sajjad, Samira Ebrahimi Kahou. *(Under Review)*. 2025. arXiv:2506.20040.
-  <br> [[PDF](https://arxiv.org/abs/2506.20040), [Code](https://github.com/agarg-dev/CLVQVAE), [Blog post](blog.html)]
+  <br> **Ankur Garg**, Xuemin Yu, Hassan Sajjad, Samira Ebrahimi Kahou. *Transactions on Machine Learning Research*, 2026.
+  <br> [[Paper](https://openreview.net/forum?id=XbBvGKSoEG), [arXiv](https://arxiv.org/abs/2506.20040), [Code](https://github.com/agarg-dev/CLVQVAE), [Blog post](posts/clvqvae/index.qmd)]
+
+* **TRACE: Temporal Risk Assessment and Concept Editing for Safer Language Generation**
+  <br> **Ankur Garg**, Xuemin Yu, Hassan Sajjad, Samira Ebrahimi Kahou. *SMASH 2026 (extended abstract)*.
+  <br> [[SMASH](https://smashcon.org/en/acceptedpapers/), [arXiv](https://arxiv.org/abs/2610.15365)]
+  <br> TRACE tracks harmful-response risk during generation, selectively steers token activations, and records the concepts involved in detection and editing. It improved streaming F1 over Kelp in five of six comparisons.
+
+* **From Codebase to Culprit (C2C): Reducing the Search Space for Bugs with Semantic Retrieval and Hierarchical Reinforcement Learning**
+  <br> **Ankur Garg**, Corey Yang-Smith, Rishav Rishav, Ahmad Abdellatif, Samira Ebrahimi Kahou. *Preprint*, 2026.
+  <br> [[arXiv](https://arxiv.org/abs/2609.38402)]
+  <br> C2C retrieves candidate code from bug reports and stack traces, then searches files, functions, and lines using hierarchical reinforcement learning. On Elasticsearch it achieved 4.3× the line-level mean reciprocal rank of the evaluated flat approach.
+
+* **Discovering Latent Groups for Robust Classification**
+  <br> **Ankur Garg**, Ulrich Aïvodji, Samira Ebrahimi Kahou, Vincent Michalski. *Preprint*, 2026.
+  <br> [[arXiv](https://arxiv.org/abs/2606.23609), [Code](https://github.com/agarg-dev/Neural-Classification-Trees), [Blog post](posts/nct/index.qmd)]
+
+* **Vector Quantized Latent Concepts: A Scalable Alternative to Clustering-Based Concept Discovery**
+  <br> Xuemin Yu, **Ankur Garg**, Samira Ebrahimi Kahou, Hassan Sajjad. *Preprint*, 2026.
+  <br> [[arXiv](https://arxiv.org/abs/2602.02726)]
+  <br> VQLC learns a codebook of interpretable concepts from frozen language-model hidden states. At 500,000 tokens it used 2.54 GB of peak memory versus 17.52 GB for K-means.
 
 * **Improving Pathology Foundation Models for Brain Tissue using Parameter Efficient Fine-tuning**
   <br> Abhishek Rajora, **Ankur Garg**, Eugene Vorontsov, Ana Nikolic, Samira Ebrahimi Kahou.
@@ -60,17 +80,20 @@ We introduce **CLVQ-VAE**, a framework that interprets Large Language Models by 
 
 * **Handwritten Text to Editable Text Document**
   <br> **Ankur Garg**, Payal Deora, D. Malathi. *ICECEIC 2019*. ISBN 978-1-7281-0173-6.
-  <br> *Developed an image preprocessing pipeline using adaptive thresholding and skew correction. Implemented novel line and word segmentation techniques to achieve **84% accuracy** on a 1,000-word test dataset.*
+  <br> *Developed image preprocessing and segmentation methods for hand-captured text. A custom-trained PyTesseract model achieved **84% word-recognition accuracy** on a 1,000-word test set.*
 
 ## Research Projects
 
-* **AutoCorrect for MultiLingual Text** (2021)
-  <br> *Advisor: Prof. Saty Raghavachary (USC)*
-  * **Objective:** Address spelling variation challenges in Transliterated Hindi-English code-mixed text.
-  * **Method:** Engineered a novel two-stage model using a **Conditional Random Field (CRF)** for language identification and a **BILSTM-BERT** model for context-aware auto-correction.
-  * **Result:** Created a custom 6,000-word dataset and achieved a **69.3% F1 score**.
+* **Kaggle Competitions** (2024)
+  * Ranked **5th of 2,201** in Steel Plate Defect Detection with a ROC-AUC of **0.899**.
+  * Achieved **0.789** quadratic weighted kappa in Automated Essay Scoring using text features and boosted trees.
+  * Built an XGBoost classifier for credit-card fraud on 85,400 entries and achieved **86.33% F1** using undersampling and a weighted loss.
 
-* **Multi-Media Morse Code Recognition** (2020)
-  * **Objective:** Enable patient-caregiver communication via Morse code recognition across diverse sound mediums (e.g., finger taps, claps).
-  * **Method:** Trained a **CRNN-CTC model** on 60 hours of audio data, enhanced with Gaussian noise for robustness.
-  * **Result:** Achieved a **98.37% F1 score** on untrained mediums, significantly surpassing single-medium baselines (2%).
+* **Code-Mixed Hindi–English Autocorrect** (2021)
+  <br> *Advisor: Prof. Saty Raghavachary (USC)*
+  * Built a two-stage model using a conditional random field for language identification and BiLSTM–BERT for spelling correction.
+  * Created a 6,000-word dataset, incorporated multilingual embeddings, and achieved **69.3% F1**.
+
+* **Multimodal Morse Code Recognition** (2020)
+  * Developed a recognizer for patient–caregiver communication using non-speech sounds such as taps and claps.
+  * Trained a CRNN–CTC model on 60 hours of audio across 13 sound sources and achieved **98.37% F1** on an unseen sound source, compared with **2%** for a single-source baseline.

@@ -21,16 +21,21 @@ about:
 
 I am a PhD student in the Department of Electrical and Software Engineering at the **University of Calgary**, advised by **Prof. Samira Ebrahimi Kahou**. I received my **M.S. in Computer Science** from the **University of Southern California**.
 
-My research focuses on **Machine Learning Interpretability** and **Large Language Models (LLMs)**. I am interested in deciphering the internal mechanisms of transformers to improve model transparency.
+My research focuses on **interpreting and auditing large language models**. I study how concepts are represented across transformer layers and how those representations can help detect and steer undesirable behavior during generation. I also work on robustness to spurious correlations.
 
-Previously, I was a Software Engineer at **Salesforce** and a Researcher at **Harvard University**.
+Previously, I was a Software Engineer at **Salesforce**, a Computer Scientist Trainee at **Harvard University**, and a Machine Learning Intern at **Apple**.
 
 
 ## News
 
-* **Jun 2026:** Submitted *"Discovering Latent Groups for Robust Classification"* (NCT) and wrote an accompanying [blog post](posts/nct/index.html).
-* **Jun 2026:** Wrote a [blog post](blog.html) explaining our CLVQ-VAE interpretability framework.
-* **Dec 2025:** Submitted our paper *"Cross-Layer Discrete Concept Discovery"*.
+* **Nov 2026:** Mila featured our CLVQ-VAE work in its [2025–2026 Impact Report](https://mila.quebec/en/about/impact-reports/impact-report-2025-2026).
+* **Nov 2026:** [*Concept Trajectories for Auditing Undesirable Behavior in Long-Form Generation*](https://openreview.net/forum?id=JiwqYqh52g) was accepted to Findings of EACL 2027.
+* **Fall 2026:** Our TRACE extended abstract got accepted at [SMASH 2026](https://smashcon.org/en/acceptedpapers/). The [full paper](https://arxiv.org/abs/2610.15365) is available on arXiv.
+* **Sep 2026:** [CLVQ-VAE](https://openreview.net/forum?id=XbBvGKSoEG) was published in *Transactions on Machine Learning Research*.
+* **Sep 2026:** Released the [C2C preprint](https://arxiv.org/abs/2609.38402) on bug localization with semantic retrieval and hierarchical reinforcement learning.
+* **Aug 2026:** Co-authored [*Facilitating Audits of Language Models*](https://mila.quebec/en/article/facilitating-audits-of-language-models) for Mila, explaining how CLVQ-VAE helps audit language models.
+* **Jun 2026:** Released the [*Discovering Latent Groups for Robust Classification*](https://arxiv.org/abs/2606.23609) preprint (NCT) and wrote an accompanying [blog post](posts/nct/index.qmd).
+* **Jun 2026:** Wrote a [blog post](posts/clvqvae/index.qmd) explaining our CLVQ-VAE interpretability framework.
 * **Oct 2025:** Presented our work *"Improving Pathology Foundation Models for Brain Tissue"* at the [AI in Medicine Symposium](https://cumming.ucalgary.ca/office/ofd/events-and-programming/ai-medicine-symposium-beyond-algorithm) and the [Alberta BME Conference](https://schulich.ucalgary.ca/biomedical/news-events/annual-alberta-biomedical-engineering-conference).
 * **Jan 2025:** Started my PhD at the University of Calgary.
 * **Mar 2023:** Completed my tenure as a Software Engineer at Salesforce.
@@ -62,7 +67,7 @@ Previously, I was a Software Engineer at **Salesforce** and a Researcher at **Ha
 ## Scholarships & Awards
 
 * **Faculty of Graduate Studies Doctoral Scholarship**, $15,000, University of Calgary, 2026
-* **Eyes High Doctoral Recruitment Scholarship**, $26,000/year, University of Calgary, 2025-2029
+* **Eyes High Doctoral Recruitment Scholarship**, $104,000 over four years, University of Calgary, 2025–2029
 * **ESE Graduate Research Award (2025-2026)**, $700, University of Calgary, 2025
 * **ESE Graduate Research Award (2024-2025)**, $1,100, University of Calgary, 2025
 * **SRM Performance Scholarship**, tuition rebate, SRM Institute, 2016-2017
